@@ -1,0 +1,15 @@
+.icon {
+  display: flex; align-items: center; justify-content: center;
+  border-radius: 50%; flex-shrink: 0;
+}
+.clear { background: rgba(251,191,36,0.15); animation: spin-slow 10s linear infinite; }
+.clouds { background: rgba(156,163,175,0.15); animation: float 4s ease-in-out infinite; }
+.rain { background: rgba(59,130,246,0.15); animation: float 3s ease-in-out infinite; }
+.drizzle { background: rgba(96,165,250,0.15); animation: float 3s ease-in-out infinite; }
+.thunderstorm { background: rgba(107,33,168,0.15); animation: shake 0.5s ease-in-out infinite; }
+.snow { background: rgba(186,230,253,0.2); animation: float 5s ease-in-out infinite; }
+.mist { background: rgba(209,213,219,0.15); opacity: 0.85; }
+.unknown { background: rgba(156,163,175,0.1); }
+@keyframes spin-slow { to { transform: rotate(360deg); } }
+@keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+@keyframes shake { 0%,100% { transform: translateX(0); } 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }

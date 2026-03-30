@@ -1,0 +1,15 @@
+.form { display: flex; gap: 0.5rem; }
+.input {
+  flex: 1; padding: 0.625rem 1rem;
+  border: 1.5px solid var(--border);
+  border-radius: 50px; font-size: 0.9375rem;
+  outline: none; background: var(--card-bg); color: var(--text);
+  transition: border-color 0.2s;
+}
+.input:focus { border-color: var(--primary); }
+.btn {
+  padding: 0.625rem 1.125rem; background: var(--primary);
+  color: #fff; border: none; border-radius: 50px;
+  font-size: 1rem; cursor: pointer; transition: background 0.2s;
+}
+.btn:hover { background: var(--primary-dark); }
